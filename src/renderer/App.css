@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom neon accent colors */
+.text-neon-teal {
+  color: #00d4aa;
+}
+
+.border-neon-teal {
+  border-color: #00d4aa;
+}
+
+.bg-neon-teal {
+  background-color: #00d4aa;
+}
+
+.hover\:border-neon-teal:hover {
+  border-color: #00d4aa;
+}
+
+.hover\:bg-teal-600:hover {
+  background-color: #0d9488;
+}
+
+/* Custom scrollbar for the preview area */
+.preview-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.preview-scrollbar::-webkit-scrollbar-track {
+  background: #374151;
+  border-radius: 4px;
+}
+
+.preview-scrollbar::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border-radius: 4px;
+}
+
+.preview-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom focus styles */
+.focus\:border-teal-400:focus {
+  border-color: #2dd4bf;
+}
+
+.focus\:outline-none:focus {
+  outline: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #374151;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
